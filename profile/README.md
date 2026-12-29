@@ -1,5 +1,3 @@
-**[SkyWalk-Aviation](https://skywalk-aviation.com)**
-
 **Professional Aviation Flight Planning & Performance Analysis**
 
 [![App](https://img.shields.io/badge/App-Live-blue)]([https://skywalk-aviation.com](https://skywalk-aviation.com))

@@ -1,8 +1,8 @@
-# SkyWalk Platform
+**[SkyWalk-Aviation](https://skywalk-aviation.com)**
 
 **Professional Aviation Flight Planning & Performance Analysis**
 
-[![App](https://img.shields.io/badge/App-Live-blue)](https://skywalkflight.com/)
+[![App](https://img.shields.io/badge/App-Live-blue)]([https://skywalk-aviation.com](https://skywalk-aviation.com))
 [![Docs](https://img.shields.io/badge/Docs-Available-green)](https://skywalk-aviation.github.io/docs/)
 [![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
 
@@ -21,7 +21,7 @@ SkyWalk is a flight planning and preparation tool designed for general aviation 
 
 ## 🚀 Quick Start
 
-**[Access the application](https://skywalkflight.com/)**
+**[SkyWalk-Aviation](https://skywalk-aviation.com/)**
 
 **[Read the documentation](https://skywalk-aviation.github.io/docs/pages/html/index.html)**
 

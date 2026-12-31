@@ -1,222 +1,73 @@
-**Professional Aviation Flight Planning & Performance Analysis**
+<a href="https://skywalk-aviation.com"><img src="img/banner.webp" width="100%" alt="Skywalk Aviation. Know if your flight works before you leave home."></a>
 
-[![App](https://img.shields.io/badge/App-Live-blue)]([https://skywalk-aviation.com](https://skywalk-aviation.com))
-[![Docs](https://img.shields.io/badge/Docs-Available-green)](https://skywalk-aviation.github.io/docs/)
-[![License](https://img.shields.io/badge/License-Proprietary-red)](LICENSE)
+<p align="center">
+  <a href="https://skywalk-aviation.vercel.app"><img src="img/button-start.png" height="44" alt="Start 30 days free"></a>&nbsp;
+  <a href="https://skywalk-aviation.com/#example"><img src="img/button-example.png" height="44" alt="See an example flight"></a>&nbsp;
+  <a href="https://skywalk-aviation.com/docs/"><img src="img/button-docs.png" height="44" alt="Read the documentation"></a>
+</p>
 
-SkyWalk is a flight planning and preparation tool designed for general aviation pilots. It provides real-time runway performance calculations, weight & balance analysis, METAR integration, and aerodrome information management to help pilots make informed go/no-go decisions.
+**Skywalk is flight preparation for pilots of light aircraft.** It checks the weather, wind, runway, weight, balance and fuel for your aircraft and your route. One screen shows what is good and what needs another look. The decision to fly stays with you.
 
+It works in your browser. You need an email address for the 30 free days, but no card.
 
-<a href="https://erdogant.substack.com/p/skywalk">
-    <img src="https://github.com/skywalk-aviation/docs/blob/main/docs/figs/composed5.jpg"
-         width="450"
-         style="float:left; margin-right:15px; margin-bottom:10px;" />
-</a>
+## The whole preparation in one place
 
-<br clear="both" />
+Fill in your flight once. Skywalk uses it everywhere, from the load sheet to your first radio call.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/check.webp" width="100%" alt="All checks of a flight from Rotterdam to Seppe, each marked good">
+      <h3>Can we go?</h3>
+      Every check for departure and arrival in one list: good, attention or danger.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/load.webp" width="100%" alt="Weight, fuel and the center of gravity inside the envelope of the aircraft">
+      <h3>Will it carry us, and for how long?</h3>
+      Weight and center of gravity inside your aircraft's own envelope, at departure and again on arrival with the fuel burned.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/runway.webp" width="100%" alt="Runway 24 on the map with wind arrows from 210 degrees at 14 knots">
+      <h3>Is the runway long enough in this wind?</h3>
+      The latest airport weather becomes headwind, crosswind and the runway length you need. Grass, wet surface and slope count too.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/map.webp" width="100%" alt="Route from Rotterdam to Seppe on a map with airspaces">
+      <h3>What is on the way?</h3>
+      Your route on a map with control zones, restricted areas, parachute and glider areas. Airfields worldwide, airspace for 15 European countries.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="img/enroute.webp" width="100%" alt="Side view of the planned altitude and the clouds, with the navigation table below it">
+      <h3>Will we stay below the clouds?</h3>
+      Your planned altitude and the reported clouds in one side view, with your navigation table right below it.
+    </td>
+    <td width="50%" valign="top">
+      <img src="img/radio.webp" width="100%" alt="Radio calls for startup and taxi with the call sign and frequencies filled in">
+      <h3>What do I say, and to whom?</h3>
+      Your radio calls in order, with your call sign, runway and frequencies filled in.
+    </td>
+  </tr>
+</table>
 
+## Don't take our word for it
 
-## 🚀 Quick Start
+Plan a flight you know, with the figures from your own flight manual. Put the results next to your own load sheet and navigation log. If you don't trust the outcome, don't buy it.
 
-**[SkyWalk-Aviation](https://skywalk-aviation.com/)**
+**[Start 30 days free](https://skywalk-aviation.vercel.app)** · [See the prices](https://skywalk-aviation.com/#price) · iPhone and iPad app: coming to the App Store
 
-**[Read the documentation](https://skywalk-aviation.github.io/docs/pages/html/index.html)**
-
----
-
-## ✨ Key Features
-
-### 🛫 Runway Performance Analysis
-- **POH-Based Calculations**: Automatic runway length computation using Pilot Operating Handbook data
-- **Multi-Factor Corrections**: Accounts for temperature, altitude, weight, wind, runway surface, slope, and safety margins
-- **Dual Distance Modes**: Calculates both threshold and 50ft obstacle clearance distances
-- **Real-Time Analysis**: Instant performance updates based on current conditions
-
-### 🌤️ Weather Integration
-- **Live METAR Data**: Automatic retrieval from nearby stations
-- **TAF Support**: Future weather trend analysis
-- **Cloud Ceiling Visualization**: Interactive cloud layer charts with circuit/CTR altitude overlays
-- **Wind Envelope Analysis**: Visual assessment of crosswind and headwind limits across variable wind conditions
-
-### ⚖️ Weight & Balance
-- **Interactive Charts**: Visual center of gravity plotting against aircraft envelope
-- **Multi-Point Validation**: Supports departure, arrival, and custom weight scenarios
-- **Real-Time Calculations**: Automatic updates as fuel burn and passenger weights change
-- **Compliance Checking**: Instant feedback on envelope limits
-
-### 🗺️ Aerodrome Information
-- **Comprehensive Database**: Detailed information for departure and arrival aerodromes
-- **Runway Visualization**: SVG-based runway layout diagrams
-- **ATC Frequencies**: Tower, ground, approach, radio, and information frequencies
-- **Custom Annotations**: User-specific notes and images for each aerodrome
-- **Route Planning**: Entry/exit points, altitudes, and circuit patterns
-
-### 📊 Visual Analytics
-- **Runway SVG Overlays**: Color-coded runway diagrams based on surface type
-- **Performance Plots**: Linear regression models fitted to POH data
-- **Weather Visualization**: Cloud coverage and wind component charts
-- **Interactive Maps**: Folium-based aerodrome location mapping
-
----
-
-## 🎯 Use Cases
-
-- **Pre-Flight Planning**: Comprehensive flight briefing with all essential aerodrome and weather data
-- **Go/No-Go Decisions**: Data-driven assessment of flight feasibility based on performance limits
-- **Weight & Balance Compliance**: Ensure aircraft loading meets certification requirements
-- **Runway Performance**: Verify adequate runway length for current conditions
-- **Weather Assessment**: Quick METAR/TAF analysis with visual cloud ceiling information
-- **Training & Education**: Teaching runway performance calculations and weather interpretation
+> [!IMPORTANT]
+> Skywalk is for educational purposes and is not meant for operational decisions. Do not navigate with it. Always check weather, NOTAMs, airspace and performance with the official sources. The pilot in command remains responsible for the flight.
 
 ---
 
-#### `runway`
-Runway performance calculations including:
-- POH data fitting and regression modeling
-- Wind correction (headwind/tailwind/crosswind)
-- Surface and condition corrections (dry/wet, hard/soft)
-- Slope adjustments
-- Safety margin application
-- SVG generation for runway layouts
-- Surface-based color coding
-- Runway geometry normalization and centering
-- Interactive runway overview diagrams
+<sub>
 
-#### `weightbalance`
-Weight & balance calculations:
-- Moment and CG computation
-- Envelope boundary checking
-- Chart.js integration for visual plotting
-- Multi-scenario support (departure/arrival/settings)
+[Website](https://skywalk-aviation.com) · [Documentation](https://skywalk-aviation.com/docs/) · [Blog post](https://erdogant.substack.com/p/skywalk) · [Privacy](https://skywalk-aviation.com/privacy.html) · [Terms of use](https://skywalk-aviation.com/terms.html) · [support@skywalk-aviation.com](mailto:support@skywalk-aviation.com)
 
-#### `tab_aerodrome`
-Aerodrome information management:
-- METAR/TAF retrieval and parsing
-- ATC frequency management
-- Runway condition tracking
-- Route and circuit altitude planning
-- Cloud ceiling and wind envelope visualization
+Skywalk © 2025–2026 Erdogan Taskesen. All rights reserved. Maps © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors and © [CARTO](https://carto.com/attributions). Airspace adapted from © [openAIP](https://www.openaip.net) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)).
 
----
-
-## 📐 Calculation Methodology
-
-### Runway Performance Calculation Pipeline
-
-1. **POH Correction**
-   - Input: Temperature, altitude (field elevation), aircraft weight
-   - Method: Linear regression model fitted to POH table data
-   - Output: Base distance requirement
-
-2. **Wind Correction**
-   - Input: Wind direction, speed, runway heading
-   - Calculation: Headwind/tailwind component
-   - Factor: Variable based on wind strength (from POH data)
-
-3. **Runway Surface Correction**
-   - Factors: Surface type (hard/soft/other) × condition (dry/wet)
-   - Multipliers defined in aircraft performance settings
-
-4. **Slope Correction**
-   - Input: Runway slope percentage
-   - Calculation: Additive correction per percent slope
-
-5. **Safety Margin**
-   - Final multiplier for operational safety buffer
-   - Typically 1.3-1.5× depending on operation type
-
-### Weight & Balance Algorithm
-
-```
-CG = (Σ(weight × arm)) / Σ(weight)
-
-Components:
-- Empty weight × empty arm
-- Pilot weight × pilot arm
-- Copilot weight × copilot arm
-- Rear passengers × rear arm(s)
-- Baggage × baggage arm
-- Fuel × fuel arm
-```
-
-## 🔧 Configuration
-
-### Aircraft Setup
-Users must configure:
-- **POH Tables**: Takeoff/landing performance data (minimum 3 data points)
-- **Weight Limits**: Empty weight, max takeoff weight, useful load
-- **Arms & Moments**: CG reference datum and station arms
-- **Performance Factors**: Surface corrections, slope factors, safety margins
-- **Envelope Points**: Weight & balance envelope boundary coordinates
-
-### Aerodrome Customization
-Per-aerodrome settings include:
-- Preferred parking position
-- Default ATC frequencies
-- Runway slope overrides
-- Custom entry/exit routes
-- Circuit altitude preferences
-- Additional notes and images
-
-
----
-
-## 📚 Documentation
-
-Comprehensive documentation is available at: [https://skywalk-aviation.github.io/docs/](https://skywalk-aviation.github.io/docs/)
-
-Documentation covers:
-- Getting started guide
-- Aircraft configuration
-- Flight planning workflow
-- Performance calculations explained
-- Weight & balance procedures
-- METAR interpretation
-- Troubleshooting
-
----
-
-## 🔒 Security & Privacy
-
-- **User Data**: Stored securely in Firestore with user-specific access
-- **Session Isolation**: Flight plan data isolated per user session
-- **No Sharing**: Flight plans and custom settings remain private
-- **HTTPS**: All communications encrypted
-
----
-
-## ⚠️ Important Disclaimers
-
-**FOR EDUCATIONAL PURPOSES ONLY**
-
-- This software is **NOT certified** for operational flight planning
-- Always verify all calculations with the official aircraft POH
-- METAR/TAF data should always be manually verified
-- Runway and aerodrome data should be verified with current NOTAM and charts
-- The developer assumes **NO LIABILITY** for use of this software
-
-**REGULATORY COMPLIANCE**: Pilots must comply with all applicable aviation regulations and always maintain appropriate safety margins.
-
----
-
-## 🐛 Known Limitations
-
-- **METAR Coverage**: Limited to stations with publicly available data
-- **Runway Database**: May not include all smaller aerodromes
-- **VRB Winds**: Variable wind (VRB) prevents accurate wind corrections
-- **POH Fitting**: Requires a minimum of 3 data points for accurate modelling
-- **Surface Types**: Generic classifications may not match specific runway conditions
-
----
-
-
-## 📄 License
-
-**Copyright (C) 2024-2025, E.Taskesen - All Rights Reserved**
-
-Unauthorised copying, modification, or distribution of this software, via any medium, is strictly prohibited.
-
----
-
-**Safe Flying! ✈️**
+</sub>

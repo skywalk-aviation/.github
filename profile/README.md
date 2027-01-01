@@ -1,7 +1,7 @@
 <a href="https://skywalk-aviation.com"><img src="https://raw.githubusercontent.com/skywalk-aviation/.github/main/profile/img/banner.webp" width="100%" alt="Skywalk Aviation. Know if your flight works before you leave home."></a>
 
 <p align="center">
-  <a href="https://skywalk-aviation.vercel.app"><img src="https://raw.githubusercontent.com/skywalk-aviation/.github/main/profile/img/button-start.png" height="44" alt="Start 30 days free"></a>&nbsp;
+  <a href="https://app.skywalk-aviation.com"><img src="https://raw.githubusercontent.com/skywalk-aviation/.github/main/profile/img/button-start.png" height="44" alt="Start 30 days free"></a>&nbsp;
   <a href="https://skywalk-aviation.com/#example"><img src="https://raw.githubusercontent.com/skywalk-aviation/.github/main/profile/img/button-example.png" height="44" alt="See an example flight"></a>&nbsp;
   <a href="https://skywalk-aviation.com/docs/"><img src="https://raw.githubusercontent.com/skywalk-aviation/.github/main/profile/img/button-docs.png" height="44" alt="Read the documentation"></a>
 </p>
@@ -57,7 +57,7 @@ Fill in your flight once. Skywalk uses it everywhere, from the load sheet to you
 
 Plan a flight you know, with the figures from your own flight manual. Put the results next to your own load sheet and navigation log. If you don't trust the outcome, don't buy it.
 
-**[Start 30 days free](https://skywalk-aviation.vercel.app)** · [See the prices](https://skywalk-aviation.com/#price) · iPhone and iPad app: coming to the App Store
+**[Start 30 days free](https://app.skywalk-aviation.com)** · [See the prices](https://skywalk-aviation.com/#price) · iPhone and iPad app: coming to the App Store
 
 > [!IMPORTANT]
 > Skywalk is for educational purposes and is not meant for operational decisions. Do not navigate with it. Always check weather, NOTAMs, airspace and performance with the official sources. The pilot in command remains responsible for the flight.
